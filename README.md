@@ -1,1 +1,2 @@
-# audio_speed_test
+# 녹음 파일 조회 속도 테스트
+새 GitHub 저장소에 압축 내부 파일을 경로 그대로 업로드하세요. `.github/workflows/build.yml`도 반드시 포함해야 합니다. Actions → Build test APK → Run workflow (또는 main에 push) → 성공한 실행 → Artifacts → audio-speed-test-apk 다운로드 후 압축을 풀고 app-debug.apk를 설치하세요. Android 8 이상, MediaStore 비교는 Android 10 이상 로컬 폴더. 폴더 선택 시간은 측정하지 않습니다. SAF와 MediaStore 모두 선택 폴더 바로 아래 M4A만 비교합니다. MediaStore 미등록 파일은 누락될 수 있습니다. 파일 내용 읽기/쓰기 없음. APK 빌드는 GitHub에서 수행합니다.
